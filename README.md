@@ -1,6 +1,6 @@
 # Suivi des migraines avec aura
 
-App web installable sur iPhone : https://antoine8371.github.io/migraines/
+App web installable sur iPhone : https://antoine8371.github.io/Migraines/
 
 Installation : ouvrir l'adresse dans Safari, Partager, « Sur l'écran d'accueil ».
 
